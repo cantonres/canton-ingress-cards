@@ -810,11 +810,23 @@ const newCardInfo = {
     introduction: 'XMP（Exotic Matter Pulse）由 Niantic Labs 开发，部署后从爆点辐射 XM 冲击波，威力随距离快速衰减但可延续数百米；已观测 1-8 级，更强版本可能存在。',
     introductionEn: 'Official Ingress collectible card.',
   },
+  'n62': {
+    name: '雷猴',
+    romanizedName: 'LEI HOU',
+    nameEn: 'Nei Hou',
+    kind: 'Biocard',
+    kindEn: 'Biocard',
+    subtype: '玩家卡',
+    subtypeEn: 'Player Card',
+    introduction: '玩家 chouj 设计的 Ingress 玩家卡（Biocard）。正面为“雷猴 / NEI HOU”（粤语“你好”的谐音），背面为玩家代号 CHOUJ；两面的抽象流体线条采用蓝、红、绿三色。',
+    introductionEn: 'A player-designed Ingress Biocard by chouj. The front reads “Nei Hou” (a Cantonese greeting) and the back bears the player handle CHOUJ, both rendered in abstract blue, red and green fluid line art.',
+  },
 }
 
 const order = [
   ...['南国 · 广州', '粤剧', '饮茶 / 早茶', '行花街 / 行花市', '扒龙舟', '飘色', '粤绣', '广彩', '灰塑', '骑楼', '榄雕', '舞狮', '煲汤'].map((name) => ({ key: name, displayName: name })),
   ...Array.from({ length: 61 }, (_, i) => ({ key: `n${String(i + 1).padStart(2, '0')}`, displayName: null })),
+  { key: 'n62', displayName: null },
 ]
 
 export const cards = order.map((entry, index) => {
